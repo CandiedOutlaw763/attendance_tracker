@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    @apply transition-colors duration-300 antialiased bg-[#FDFDFD] text-[#1A1A1A];
+  }
+  
+  .dark body {
+    @apply bg-[#1A1A1A] text-[#FDFDFD];
+  }
+}
+
+/* Custom scrollbars for the horizontal timetable builder */
+::-webkit-scrollbar {
+  height: 12px;
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-black border-2 border-[#FDFDFD];
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-[#FDFDFD] border-2 border-black;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-800;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-200;
+}

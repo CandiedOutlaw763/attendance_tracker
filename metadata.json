@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Tracker",
+  "description": "A responsive, single-page application for college students to track their class attendance and timetables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
